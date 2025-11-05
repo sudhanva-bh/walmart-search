@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Optional system files
+.DS_Store
+Thumbs.db
+
+# Optional editor files
+.vscode/
+.idea/
